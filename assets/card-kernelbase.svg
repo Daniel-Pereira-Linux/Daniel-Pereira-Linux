@@ -27,6 +27,6 @@
 <text x="80" y="67" class="t">Kernelbase</text>
 <circle cx="520.4" cy="57" r="5.5" fill="#e34c26"/>
 <text x="532.4" y="62" class="l" textLength="33.6" lengthAdjust="spacingAndGlyphs">HTML</text>
-<text x="34" y="118" class="d">A documentação do kernel Linux em português,</text><text x="34" y="143" class="d">centralizada em um lugar só para quem está</text><text x="34" y="168" class="d">começando e para quem já contribui.</text>
+<text x="34" y="118" class="d">The Linux kernel documentation in Portuguese,</text><text x="34" y="143" class="d">all in one place, for people who are starting</text><text x="34" y="168" class="d">out and for those who already contribute.</text>
 <text x="34" y="222" class="f" textLength="369.6" lengthAdjust="spacingAndGlyphs">→ github.com/Daniel-Pereira-Linux/Kernelbase</text>
 </svg>

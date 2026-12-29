@@ -27,6 +27,6 @@
 <text x="80" y="67" class="t">MilizOS</text>
 <circle cx="503.6" cy="57" r="5.5" fill="#3572a5"/>
 <text x="515.6" y="62" class="l" textLength="50.4" lengthAdjust="spacingAndGlyphs">Python</text>
-<text x="34" y="118" class="d">O Linux em que tudo é commit. Distribuição baseada</text><text x="34" y="143" class="d">em Fedora em que a máquina inteira tem histórico:</text><text x="34" y="168" class="d">sistema, arquivos e logs voltam a qualquer ponto.</text>
+<text x="34" y="118" class="d">The Linux where everything is a commit. A distro</text><text x="34" y="143" class="d">based on Fedora where the whole machine has history:</text><text x="34" y="168" class="d">system, files and logs can go back to any point.</text>
 <text x="34" y="222" class="f" textLength="134.4" lengthAdjust="spacingAndGlyphs">→ milizos.com.br</text>
 </svg>

@@ -27,6 +27,6 @@
 <text x="80" y="67" class="t">Upstream</text>
 <circle cx="495.2" cy="57" r="5.5" fill="#8b5cf6"/>
 <text x="507.2" y="62" class="l" textLength="58.8" lengthAdjust="spacingAndGlyphs">patches</text>
-<text x="34" y="118" class="d">Linux kernel: mantenedor da documentação pt_BR.</text><text x="34" y="143" class="d">git-l10n/git-po: tradução do Git.</text><text x="34" y="168" class="d">apache/cloudstack: correções e backports.</text>
-<text x="34" y="222" class="f" textLength="285.6" lengthAdjust="spacingAndGlyphs">→ contribuições em outros projetos</text>
+<text x="34" y="118" class="d">Linux kernel: pt_BR documentation maintainer.</text><text x="34" y="143" class="d">git-l10n/git-po: pt_BR team leader.</text><text x="34" y="168" class="d">apache/cloudstack: fixes and backports.</text>
+<text x="34" y="222" class="f" textLength="277.2" lengthAdjust="spacingAndGlyphs">→ contributions to other projects</text>
 </svg>

@@ -27,6 +27,6 @@
 <text x="80" y="67" class="t">maloki</text>
 <circle cx="520.4" cy="57" r="5.5" fill="#dea584"/>
 <text x="532.4" y="62" class="l" textLength="33.6" lengthAdjust="spacingAndGlyphs">Rust</text>
-<text x="34" y="118" class="d">Transforma o Linux que está rodando, sem os dados</text><text x="34" y="143" class="d">pessoais, em um template QEMU ou em uma ISO</text><text x="34" y="168" class="d">instalável. BIOS, UEFI e Secure Boot.</text>
+<text x="34" y="118" class="d">Turns the running Linux system, without personal</text><text x="34" y="143" class="d">data, into a QEMU template or an installable ISO.</text><text x="34" y="168" class="d">BIOS, UEFI and Secure Boot.</text>
 <text x="34" y="222" class="f" textLength="336.0" lengthAdjust="spacingAndGlyphs">→ github.com/Daniel-Pereira-Linux/maloki</text>
 </svg>
